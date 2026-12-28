@@ -1,5 +1,11 @@
 # Changelog
 
+## KitePodModels v0.4.4 - 2026-12-28
+
+### Changed
+
+- Allow `KiteUtils` 0.15. The KCU model reads settings only, so the new sign of the heading and the course does not reach this package.
+
 ## KitePodModels v0.4.3 - 2026-11-14
 
 ### Changed
