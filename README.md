@@ -20,7 +20,7 @@ Two P controllers are used.
 The geometric nonlinearity due to the change of the effective drum diameter of the drum with the depower tape is taken into account.
 
 ## Installation
-Follow the instructions at [Installation of Julia](https://ufechner7.github.io/2026/10/24/installing-julia-1.13-and-vscode.html), using Julia 1.12 or later. Then you can add `KitePodModels` from  Julia's package manager, by typing 
+Follow the instructions at [Installation of Julia](https://ufechner7.github.io/2026/10/24/installing-julia-1.13-and-vscode.html), using Julia 1.12, 1.13 or 1.14. Then you can add `KitePodModels` from  Julia's package manager, by typing 
 ```julia
 using Pkg
 pkg"add KitePodModels"
