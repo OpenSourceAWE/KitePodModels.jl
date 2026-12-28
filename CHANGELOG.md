@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- Support Julia 1.14, also the optimized build, the juliaup channel `1.14+opt`: CI tests it on Ubuntu, with its release candidate until 1.14.0 is out.
+- Default manifests for Julia 1.13 and 1.14.
+
+### Changed
+
+- `bin/update_default_manifests` uses the channel `<version>+opt` of a Julia version if only that one is installed.
+
 ## KitePodModels v0.4.4 - 2026-12-28
 
 ### Changed
